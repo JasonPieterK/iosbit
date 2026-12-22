@@ -1,6 +1,11 @@
-# iOS Animation
+<h1 align="center">iOS Animation</h1>
 
-Specs and Android (Jetpack Compose) reference code that copy the **motion** of native iOS UI. One folder per animation, one code per animation.
+<p align="center">Specs and Android (Jetpack Compose) reference code that copy the <strong>motion</strong> of native iOS UI. One folder per animation, one code per animation.</p>
+
+<p align="center">
+  <img src="https://shieldcn.dev/badge/stack-Jetpack%20Compose-0a0a0a.svg" alt="stack: Jetpack Compose">
+  <img src="https://shieldcn.dev/github/stars/JasonPieterK/iosbit.svg" alt="GitHub stars">
+</p>
 
 | Code | Animation | Folder | Preview |
 |---|---|---|---|
